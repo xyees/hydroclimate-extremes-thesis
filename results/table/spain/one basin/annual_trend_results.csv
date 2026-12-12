@@ -1,0 +1,11 @@
+basin,column,analysis,slope_unit,years_used,sen_slope_per_decade,mk_p_value,p_for_decision,significant_at_0_05
+"7004014","P_total_mm","Primary","mm per decade",60,-11.6135416666667,0.264363288879395,0.264363288879395,FALSE
+"7004014","AET_total_mm","Primary","mm per decade",60,-1.63647959183674,0.527769267559052,0.527769267559052,FALSE
+"7004014","P_heavy_mm","Exploratory","mm per decade",60,-6.02730654761905,0.20436704158783,0.266354969569615,FALSE
+"7004014","P_other_mm","Exploratory","mm per decade",60,-6.61542933810375,0.208952188491821,0.266354969569615,FALSE
+"7004014","AET_event_mm","Exploratory","mm per decade",60,7.71857142857143,0.01619553565979,0.0323910713195801,TRUE
+"7004014","AET_other_mm","Exploratory","mm per decade",60,-10.1253787878788,1.76795510924421e-05,0.000141436408739537,TRUE
+"7004014","heavy_P_days","Exploratory","days per decade",60,-0.298573975044563,0.233060598373413,0.266354969569615,FALSE
+"7004014","AET_event_days","Exploratory","days per decade",60,5,0.00362241268157959,0.0144896507263184,TRUE
+"7004014","P_heavy_percent","Exploratory","percentage points per decade",60,-0.560304527200907,0.403431415557861,0.403431415557861,FALSE
+"7004014","AET_event_percent","Exploratory","percentage points per decade",60,1.99334907636923,0.00553035736083984,0.0147476196289063,TRUE

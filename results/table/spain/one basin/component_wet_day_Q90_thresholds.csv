@@ -1,0 +1,6 @@
+basin,component,reference_start,reference_end,reference_wet_days,wet_day_q90_mm
+7004014,P,1961,1990,2891,11
+7004014,AET,1961,1990,2891,2.24
+7004014,PET,1961,1990,2891,3.66
+7004014,Q,1961,1990,2891,0.96
+7004014,Q_surf,1961,1990,2891,1.16
