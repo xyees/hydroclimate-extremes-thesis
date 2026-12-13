@@ -31,6 +31,4 @@ Examine heavy precipitation and extreme evaporation events and their contributio
 ├── results/
 │   ├── tables/                        # Audit logs, basin summaries, trend & lag tables
 │   └── figures/                       # High-resolution publication-ready figures
-├── AGENTS.md                          # Project-wide rules for AI-assisted research workflows
-├── history.md                         # Chronological scientific, technical & AI-contribution log
 └── README.md                          # Project overview and reproducibility guide
