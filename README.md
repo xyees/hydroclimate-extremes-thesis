@@ -1,6 +1,6 @@
 # Linking Daily Hydroclimatic Extremes to Long-Term Terrestrial Water-Cycle Trends Along a European Hydro-Climate Gradient
 
-MSc thesis, Faculty of Environmental Sciences, Czech University of Life Sciences Prague. Supervisor: doc. Mgr. Ing. Ioannis Markonis, Ph.D.
+MSc thesis, Faculty of Environmental Sciences, Czech University of Life Sciences Prague. Supervisor: doc. Yannis Markonis, M.Sc., Ph.D.
 
 ## Research scope
 Compare Ireland (Atlantic), Czech Republic (Continental), and Spain (Mediterranean), nominally over 1961–2020 subject to verified data availability. 
