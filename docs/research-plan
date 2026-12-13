@@ -1,0 +1,11 @@
+Thesis Research Proposal & Objectives: 
+Examines how daily heavy precipitation events and extreme evaporation events (ExEvEs) shape multi-decadal trends (1960–2019/1961–2020) in precipitation, actual and potential evapotranspiration, runoff, and terrestrial water storage across a European hydroclimatic gradient represented by Spain (water-limited Mediterranean), Czechia (transitional Continental), and Ireland (energy-limited Atlantic).
+
+Foundational Literature & Datasets:
+    Markonis (2025): Establishes the event-based statistical framework for Extreme Evaporation Events (ExEvEs), demonstrating that evaporation anomalies cluster in time and can intensify independently of annual mean evaporation.   
+    Thakur et al. (2025 / Zenodo 20479866): Evaluates how 12 potential evapotranspiration (PET) formulations affect mHM-simulated hydrological trends across 553 European catchments, providing the daily observation-forced mHM time series used in the thesis.
+
+Current Project Progress & R Workflow:
+Completed for Spain: Full data preparation, water-balance closure checks, daily extreme detection, annual/seasonal Sen–Mann–Kendall trend partitioning, and day 0 to +7 post-rainfall storage lag analyses have been executed.
+Remaining Work: Standardizing the R pipeline of Spain, replicating the exact workflow for the Czech and Irish basins, adding moving-window variance and quantile-regression tail analyses, and generating the final three-region comparative synthesis.
+    
